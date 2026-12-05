@@ -7,7 +7,7 @@
 ## Citation
 
 Source:
-[`DESCRIPTION`](https://github.com/pedrobtz/zusbml/blob/main/DESCRIPTION)
+[`DESCRIPTION`](https://github.com/pedrobtz/zusbml/blob/0.1.0/DESCRIPTION)
 
 Baltazar P (2026). *zusbml: Read, Write and Derive Equations from SBML
 Models*. R package version 0.1.0, <https://pedrobtz.github.io/zusbml/>.

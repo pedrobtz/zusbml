@@ -2,6 +2,8 @@
 
 ## zusbml 0.1.0
 
+CRAN release: 2026-12-04
+
 - Initial CRAN submission.
 
 - [`sbml_read()`](https://pedrobtz.github.io/zusbml/reference/sbml_read.md)
