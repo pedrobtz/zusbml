@@ -4,6 +4,7 @@
 # zusbml
 
 <!-- badges: start -->
+[![CRAN status](https://www.r-pkg.org/badges/version/zusbml)](https://CRAN.R-project.org/package=zusbml)
 
 [![Lifecycle:
 experimental](https://img.shields.io/badge/lifecycle-experimental-orange.svg)](https://lifecycle.r-lib.org/articles/stages.html#experimental)
